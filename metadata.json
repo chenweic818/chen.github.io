@@ -1,0 +1,6 @@
+{
+  "name": "智匯中樞 Synapse Hub App",
+  "description": "整合時間管理、數位消息網、計畫進度紀錄與雙模式筆記的個人學習與訊息中樞平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
